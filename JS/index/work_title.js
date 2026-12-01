@@ -6,7 +6,8 @@ const workTitles = [
   "I do Digital Art",
   "I do Game Dev",
   "I do 3D Animation",
-  "I do Python Coding"
+  "I do Python Coding",
+  "I do Rust Programming"
 ];
 
 const moreInfoTitles = [
@@ -15,7 +16,8 @@ const moreInfoTitles = [
   "Digital Art with Krita",
   "Game Development with Godot 4 / Gdscript",
   "3D Animation with Blender",
-  "Python Coding with Python 3"
+  "Python Coding with Python 3",
+  "Rust Programming with Rust"
 ];
 
 const titleElement = document.getElementById("workTitle");
