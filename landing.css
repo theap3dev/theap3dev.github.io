@@ -8,19 +8,24 @@ body {
     display: grid;
     place-items: center;
     min-height: 100vh;
+    min-height: 100dvh;
+    padding: 1rem;
     margin: 0;
     background-image: linear-gradient(to top, #211631, #654597);
     font-family: 'Pixelify Sans', sans-serif;
 }
 
 .landingMainWindow {
-    width: 56%;
-    height: 50vh;
+    width: clamp(18rem, 56vw, 56rem);
+    max-width: calc(100vw - 2rem);
+    height: clamp(12rem, 50vh, 32rem);
+    max-height: calc(100dvh - 2rem);
     background-image: linear-gradient(to top, #4353CE, #222A68);
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
+    overflow: hidden;
 }
 
 .landingMainWindowContent {
@@ -29,7 +34,7 @@ body {
 
 .landingMainWindowText {
     -webkit-text-stroke: 2.3px #000000;
-    font-size: 2.3rem;
+    font-size: clamp(1.5rem, 4vmin, 2.3rem);
     color: #ffffff;
 }
 
@@ -41,7 +46,7 @@ body {
     box-sizing: border-box;
     color: #777777;
     background-image: linear-gradient(to right, #000000, #2B2B2B);
-    height: 1.23rem;
+    height: clamp(1.2rem, 2.5vmin, 1.5rem);
     justify-content: flex-start;
     align-items: center;
     width: 100%;
@@ -72,12 +77,10 @@ body {
 .landingMainMainWindow {
     position: relative;
     overflow: hidden;
-    margin-top: 0.6rem;
-    margin-bottom: 0.78rem;
-    margin-left: 1rem;
-    margin-right: 1rem;
-    width: 96%;
-    height: 100%;
+    margin: clamp(0.4rem, 1.2vmin, 0.6rem) 1rem clamp(0.5rem, 1.5vmin, 0.78rem);
+    width: calc(100% - 2rem);
+    min-height: 0;
+    flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
