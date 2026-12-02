@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    cursor: url('img/webcursor.png'), auto;
+}
+
+body {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 1rem;
+    margin: 0;
+    background-image: linear-gradient(to top, #211631, #654597);
+    font-family: 'Pixelify Sans', sans-serif;
+}
+
+.aboutMain {
+    width: 90%;
+    max-width: calc(100vw - 2rem);
+    height: 85%;
+    max-height: calc(100dvh - 2rem);
+    background-image: linear-gradient(to top, #4351ce8e, #7d12c5);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.aboutTitle {
+    text-align: center;
+    color: #ffffff;
+    font-size: 253%;
+    padding: 1rem;
+}
+
+.aboutContentText {
+    text-align: center;
+    color: #ffffff;
+    font-size: 150%;
+    padding: 1rem;
+}
+
+.aboutBackButton {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 150%;
+    padding: 1rem;
+    border: 2px solid #ffffff;
+    border-radius: 0.5rem;
+    transition: background-color 0.3s, color 0.3s;
+    left: 7rem;
+    position: absolute;
+}

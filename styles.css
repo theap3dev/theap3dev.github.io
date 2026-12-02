@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    cursor: url('img/webcursor.png'), auto;
+}
+
+body {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 1rem;
+    margin: 0;
+    background-image: linear-gradient(to top, #211631, #654597);
+    font-family: 'Pixelify Sans', sans-serif;
+}
+
+.ScrollingText {
+    container-type: inline-size;
+    display: flex;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    color: #777777;
+    background-image: linear-gradient(to right, #000000, #2B2B2B);
+    height: clamp(1.2rem, 2.5vmin, 1.5rem);
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+}
+
+.ScrollingTextTrack {
+    display: flex;
+    flex-shrink: 0;
+    width: max-content;
+    animation: scroll 20s linear infinite;
+}
+
+.ScrollingTextContent {
+    flex: none;
+    padding-left: 100cqi;
+    padding-right: 3rem;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.contentBorder {
+    text-align: center;
+    background-image: linear-gradient(to top, #4353CE, #222A68);
+    width: 75%;
+    height: 90%;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.topBarButton {
+    cursor: pointer;
+    color: #ffffff;
+    margin: 0.5rem;
+    margin-top: 0.5rem;
+    transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+
+}
+
+.topBarButton:hover {
+    background-color: #6c2277;
+}
+
+.topBar {
+    margin: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem;
+    background-image: linear-gradient(to top, #8f43ce, #4f1baf);
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.mainContentTitle {
+    font-size: clamp(1.5rem, 4vmin, 2rem);
+    color: #ffffff;
+    margin: 1rem;
+    -webkit-text-stroke: 2.3px #000000;
+}
+
+.sampleArt {
+    width: 20%;
+    height: auto;
+    max-height: 30vh;
+    max-height: 30dvh;
+    object-fit: contain;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transition: transform 180ms ease;
+    margin: 1rem;
+}
+
+.mainContentBodyText {
+    font-size: clamp(1rem, 2.5vmin, 1.2rem);
+    color: #ffffff;
+    margin: 1rem;
+}
+
+.sampleArtText {
+    font-size: clamp(0.8rem, 2vmin, 1rem);
+    color: #ffffff;
+    margin: 1rem;
+}
+
+.someMainContentExampleStuffIdk {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    margin: 1rem;
+}
+
+.sampleArtTimelapseLink {
+    color: #e7b6f3;
+    font-size: clamp(0.8rem, 2vmin, 1rem);
+    margin-bottom: 1rem;
+    transition: color 180ms ease;
+}
+
+.mainContentBodyText {
+    color: #ffffff;
+    text-decoration: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.sampleArtTimelapseLink:hover {
+    color: #bd47e0;
+    text-decoration: underline;
+    transition: color 180ms ease;
+}
+
+.sampleArt:hover {
+    transform: scale(1.05);
+    transition: transform 180ms ease;
+}
+
+.linkButtonsTitle {
+    font-size: 300%;
+    color: #ffffff;
+    margin: 1rem;
+}
+
+.linkButtonsSubtitle {
+    font-size: 125%;
+    color: #ffffff;
+    margin: 1rem;
+}
+
+.linkButtons {
+    gap: 1rem;
+    margin: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    border-radius: 1rem;
+    padding-top: 0.5rem;
+    padding-bottom: 2rem;
+}
+
+.motto {
+    font-size: clamp(1rem, 2.5vmin, 1.2rem);
+    color: #ffffff;
+    text-align: center;
+}
+
+.mottoAuthor {
+    font-size: clamp(0.8rem, 2vmin, 1rem);
+    color: #ffffff;
+    text-align: center;
+    padding-bottom: 1rem;
+}

@@ -4,6 +4,11 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+    cursor: url('img/webcursor.png'), auto;
+}
+
 body {
     display: grid;
     place-items: center;
@@ -26,6 +31,7 @@ body {
     justify-content: flex-start;
     align-items: center;
     overflow: hidden;
+    border-radius: 1rem;
 }
 
 .landingMainWindowContent {
@@ -85,6 +91,8 @@ body {
     justify-content: center;
     align-items: center;
     background-image: linear-gradient(to top, #000000, #2c2c2c);
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 }
 
 .landingBinaryPattern {
@@ -103,4 +111,36 @@ body {
     z-index: 1;
     width: clamp(2rem, 8%, 4rem);
     height: auto;
+}
+
+.landingCatDanceGif {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    z-index: 1;
+    width: clamp(11rem, 8%, 5rem);
+    height: auto;
+}
+
+.landingMainMainWindowContentText {
+    color: #ffffff;
+    font-size: clamp(0.8rem, 2vmin, 1.2rem);
+}
+
+.landingEnterButton {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #654597;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: clamp(0.8rem, 2vmin, 1.2rem);
+    transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.landingEnterButton:hover {
+    background-color: #a17ed8;
+    box-shadow: 0 0.3rem 0.8rem rgb(0 0 0 / 35%);
+    transform: translateY(-2px) scale(1.04);
 }
