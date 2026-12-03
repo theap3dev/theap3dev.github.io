@@ -6,7 +6,7 @@
 
 html {
     scroll-behavior: smooth;
-    cursor: url('img/webcursor.png'), auto;
+    cursor: url('../img/webcursor.png'), auto;
 }
 
 body {
@@ -42,12 +42,21 @@ body {
     padding: 1rem;
 }
 
-.aboutContentText {
+.aboutContent {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.aboutTextContent {
     text-align: center;
     color: #ffffff;
     font-size: 150%;
     padding: 1rem;
 }
+
 
 .aboutBackButton {
     text-decoration: none;

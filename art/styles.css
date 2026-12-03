@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+html {
+    scroll-behavior: smooth;
+    cursor: url('../img/webcursor.png'), auto;
+}
+
+body {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 1rem;
+    margin: 0;
+    background-image: linear-gradient(to top, #211631, #654597);
+    font-family: 'Pixelify Sans', sans-serif;
+}
+
+.artRoot {
+    width: 90%;
+    max-width: calc(100vw - 2rem);
+    height: calc(100vh - 2rem);
+    height: calc(100dvh - 2rem);
+    margin-inline: auto; /* centers the 90% wide box */
+    background-image: linear-gradient(to top, #4351ce8e, #7d12c5);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.artContent {
+    padding: 1rem;
+    margin: 1rem;
+    width: 100%;
+    min-height: 0;
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(14rem, 100%), 1fr));
+    grid-auto-rows: max-content;
+    align-content: start;
+    gap: 1.25rem;
+    padding: 1.25rem;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.4) transparent;
+}
+
+.artPiece {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: 0.75rem;
+    background: rgba(0, 0, 0, 0.25);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.artPiece img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+img.artPiece {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+.artPiece:hover,
+.artPiece:focus-visible {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.artPiece:hover img {
+    transform: scale(2.05);
+}
+
+.artTitle {
+    text-align: center;
+    color: #ffffff;
+    font-size: 253%;
+    padding: 1rem;
+}
+
+.artBackButton {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 150%;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    background-color: #654597;
+    transition: background-color 0.3s ease;
+}
+
+.artPiece {
+    width: 100%;
+    max-width: 20rem;
+    height: auto;
+    max-height: 70vh;
+    object-fit: contain;
+    background-image: linear-gradient(to top, #4351ce8e, #7d12c5);
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.artPiece:hover {
+    transform: scale(1.1);
+}
